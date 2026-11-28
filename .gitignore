@@ -3,7 +3,7 @@
 .RData
 .Ruserdata
 /data/raster/download/
-/results/SDMs/**/*.rds
+/results/SDMs/
 /jorge/
 /prunus/
 /doc/Title page.docx
