@@ -1,0 +1,7 @@
+"full.name","PA","run","algo","metric.eval","cutoff","sensitivity","specificity","calibration","validation","evaluation"
+"Culcita.macrocarpa_PA1_RUN1_RF","PA1","RUN1","RF","TSS",455,100,100,1,0.818,NA
+"Culcita.macrocarpa_PA1_RUN1_RF","PA1","RUN1","RF","AUCroc",455,100,100,1,0.942,NA
+"Culcita.macrocarpa_PA1_allRun_RF","PA1","allRun","RF","TSS",465,100,100,1,NA,NA
+"Culcita.macrocarpa_PA1_allRun_RF","PA1","allRun","RF","AUCroc",464,100,100,1,NA,NA
+"Culcita.macrocarpa_allData_allRun_RF","allData","allRun","RF","TSS",465,100,100,1,NA,NA
+"Culcita.macrocarpa_allData_allRun_RF","allData","allRun","RF","AUCroc",464,100,100,1,NA,NA

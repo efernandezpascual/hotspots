@@ -1,0 +1,21 @@
+"Species","PA","algo","metric.eval","mean","sd","min","max","n"
+"Dryopteris aemula","PA1","GBM","AUCroc",0.9246,0.0227442300375282,0.894,0.949,5
+"Dryopteris aemula","PA1","GBM","TSS",0.6494,0.104979998094875,0.533,0.743,5
+"Dryopteris aemula","PA1","RF","AUCroc",0.9172,0.0340543682954184,0.865,0.952,5
+"Dryopteris aemula","PA1","RF","TSS",0.6384,0.0856784687071378,0.506,0.708,5
+"Dryopteris aemula","PA2","GBM","AUCroc",0.874,0.0896493167849036,0.743,0.995,5
+"Dryopteris aemula","PA2","GBM","TSS",0.4802,0.329129457812576,-0.039,0.846,5
+"Dryopteris aemula","PA2","RF","AUCroc",0.8286,0.125348713595314,0.651,0.988,5
+"Dryopteris aemula","PA2","RF","TSS",0.5014,0.289067120233346,0.092,0.846,5
+"Dryopteris aemula","PA3","GBM","AUCroc",0.9196,0.0455499725576207,0.839,0.947,5
+"Dryopteris aemula","PA3","GBM","TSS",0.693,0.143953117368121,0.489,0.84,5
+"Dryopteris aemula","PA3","RF","AUCroc",0.911,0.0400562105047395,0.847,0.939,5
+"Dryopteris aemula","PA3","RF","TSS",0.682,0.0915614547721911,0.532,0.763,5
+"Dryopteris aemula","PA4","GBM","AUCroc",0.9132,0.0511878891926596,0.827,0.951,5
+"Dryopteris aemula","PA4","GBM","TSS",0.6782,0.0565791481024591,0.584,0.726,5
+"Dryopteris aemula","PA4","RF","AUCroc",0.9294,0.024213632523849,0.893,0.958,5
+"Dryopteris aemula","PA4","RF","TSS",0.691,0.0615020324867398,0.593,0.756,5
+"Dryopteris aemula","PA5","GBM","AUCroc",0.9042,0.0370229658455397,0.867,0.949,5
+"Dryopteris aemula","PA5","GBM","TSS",0.6586,0.104720103132111,0.515,0.781,5
+"Dryopteris aemula","PA5","RF","AUCroc",0.8952,0.0535182211961496,0.845,0.957,5
+"Dryopteris aemula","PA5","RF","TSS",0.612,0.144019095956057,0.505,0.781,5

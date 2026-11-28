@@ -1,0 +1,21 @@
+"Species","PA","algo","metric.eval","mean","sd","min","max","n"
+"Davallia canariensis","PA1","GBM","AUCroc",0.9184,0.0394499683143092,0.872,0.974,5
+"Davallia canariensis","PA1","GBM","TSS",0.76,0.0868245357027609,0.707,0.914,5
+"Davallia canariensis","PA1","RF","AUCroc",0.8978,0.0543663498866716,0.835,0.975,5
+"Davallia canariensis","PA1","RF","TSS",0.7544,0.108391881614815,0.675,0.914,5
+"Davallia canariensis","PA2","GBM","AUCroc",0.915,0.0351781181986757,0.867,0.963,5
+"Davallia canariensis","PA2","GBM","TSS",0.7048,0.132182449667117,0.541,0.868,5
+"Davallia canariensis","PA2","RF","AUCroc",0.8938,0.0385382926451082,0.856,0.959,5
+"Davallia canariensis","PA2","RF","TSS",0.6824,0.131410806252758,0.538,0.895,5
+"Davallia canariensis","PA3","GBM","AUCroc",0.8986,0.0715178299447068,0.791,0.969,5
+"Davallia canariensis","PA3","GBM","TSS",0.6786,0.120844114461566,0.493,0.827,5
+"Davallia canariensis","PA3","RF","AUCroc",0.8872,0.069214882792648,0.788,0.968,5
+"Davallia canariensis","PA3","RF","TSS",0.6568,0.19586525980888,0.437,0.855,5
+"Davallia canariensis","PA4","GBM","AUCroc",0.891,0.0807681868064401,0.757,0.957,5
+"Davallia canariensis","PA4","GBM","TSS",0.6548,0.20536479737287,0.323,0.847,5
+"Davallia canariensis","PA4","RF","AUCroc",0.887,0.0690507060065283,0.778,0.95,5
+"Davallia canariensis","PA4","RF","TSS",0.6562,0.196396792234497,0.38,0.847,5
+"Davallia canariensis","PA5","GBM","AUCroc",0.8978,0.0737678791887092,0.782,0.971,5
+"Davallia canariensis","PA5","GBM","TSS",0.6372,0.0573123023442611,0.58,0.697,5
+"Davallia canariensis","PA5","RF","AUCroc",0.8778,0.0496155217648671,0.809,0.949,5
+"Davallia canariensis","PA5","RF","TSS",0.6278,0.0569227546768426,0.574,0.7,5

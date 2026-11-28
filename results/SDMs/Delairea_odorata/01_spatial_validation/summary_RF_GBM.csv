@@ -1,0 +1,21 @@
+"Species","PA","algo","metric.eval","mean","sd","min","max","n"
+"Delairea odorata","PA1","GBM","AUCroc",0.9126,0.026801119379608,0.871,0.942,5
+"Delairea odorata","PA1","GBM","TSS",0.6788,0.0440306711282033,0.632,0.739,5
+"Delairea odorata","PA1","RF","AUCroc",0.9194,0.00673052746818554,0.909,0.926,5
+"Delairea odorata","PA1","RF","TSS",0.6948,0.0441723895663343,0.644,0.747,5
+"Delairea odorata","PA2","GBM","AUCroc",0.8762,0.0536115659163207,0.81,0.957,5
+"Delairea odorata","PA2","GBM","TSS",0.5912,0.106189453336949,0.499,0.756,5
+"Delairea odorata","PA2","RF","AUCroc",0.9032,0.0425875568681746,0.828,0.933,5
+"Delairea odorata","PA2","RF","TSS",0.6874,0.114255415626569,0.504,0.789,5
+"Delairea odorata","PA3","GBM","AUCroc",0.9166,0.0651099070802593,0.82,0.994,5
+"Delairea odorata","PA3","GBM","TSS",0.6494,0.154534138623153,0.498,0.882,5
+"Delairea odorata","PA3","RF","AUCroc",0.925,0.0509558632543891,0.847,0.969,5
+"Delairea odorata","PA3","RF","TSS",0.6198,0.106633484422108,0.471,0.755,5
+"Delairea odorata","PA4","GBM","AUCroc",0.905,0.038347098977628,0.872,0.963,5
+"Delairea odorata","PA4","GBM","TSS",0.6094,0.115476404516247,0.498,0.764,5
+"Delairea odorata","PA4","RF","AUCroc",0.9134,0.040475918766595,0.851,0.963,5
+"Delairea odorata","PA4","RF","TSS",0.6996,0.0396080799837609,0.667,0.764,5
+"Delairea odorata","PA5","GBM","AUCroc",0.9052,0.0421271883704574,0.846,0.955,5
+"Delairea odorata","PA5","GBM","TSS",0.5422,0.219059809184615,0.176,0.714,5
+"Delairea odorata","PA5","RF","AUCroc",0.9226,0.044421841474662,0.852,0.962,5
+"Delairea odorata","PA5","RF","TSS",0.6494,0.0777450963083846,0.533,0.733,5

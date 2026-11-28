@@ -1,0 +1,7 @@
+"full.name","PA","run","algo","metric.eval","cutoff","sensitivity","specificity","calibration","validation","evaluation"
+"Crocosmia.crocosmiiflora_PA1_RUN1_RF","PA1","RUN1","RF","TSS",480,100,100,1,0.592,NA
+"Crocosmia.crocosmiiflora_PA1_RUN1_RF","PA1","RUN1","RF","AUCroc",483,100,100,1,0.856,NA
+"Crocosmia.crocosmiiflora_PA1_allRun_RF","PA1","allRun","RF","TSS",475,100,100,1,NA,NA
+"Crocosmia.crocosmiiflora_PA1_allRun_RF","PA1","allRun","RF","AUCroc",472,100,100,1,NA,NA
+"Crocosmia.crocosmiiflora_allData_allRun_RF","allData","allRun","RF","TSS",475,100,100,1,NA,NA
+"Crocosmia.crocosmiiflora_allData_allRun_RF","allData","allRun","RF","AUCroc",472,100,100,1,NA,NA

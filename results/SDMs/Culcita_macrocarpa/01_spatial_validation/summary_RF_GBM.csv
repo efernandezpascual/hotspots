@@ -1,0 +1,21 @@
+"Species","PA","algo","metric.eval","mean","sd","min","max","n"
+"Culcita macrocarpa","PA1","GBM","AUCroc",0.8834,0.139647055106794,0.639,0.973,5
+"Culcita macrocarpa","PA1","GBM","TSS",0.5816,0.231443945697441,0.215,0.826,5
+"Culcita macrocarpa","PA1","RF","AUCroc",0.9102,0.0865546070408733,0.764,0.979,5
+"Culcita macrocarpa","PA1","RF","TSS",0.6202,0.203713524342396,0.278,0.826,5
+"Culcita macrocarpa","PA2","GBM","AUCroc",0.827,0.0731060872978441,0.731,0.933,5
+"Culcita macrocarpa","PA2","GBM","TSS",0.3516,0.31908588185628,-0.077,0.667,5
+"Culcita macrocarpa","PA2","RF","AUCroc",0.7868,0.192446615974405,0.462,0.967,5
+"Culcita macrocarpa","PA2","RF","TSS",0.3756,0.223479976731697,0,0.567,5
+"Culcita macrocarpa","PA3","GBM","AUCroc",0.8852,0.0785728960901913,0.767,0.976,5
+"Culcita macrocarpa","PA3","GBM","TSS",0.6322,0.161207009773149,0.46,0.786,5
+"Culcita macrocarpa","PA3","RF","AUCroc",0.878,0.0699106572705478,0.8,0.964,5
+"Culcita macrocarpa","PA3","RF","TSS",0.6768,0.156734488865725,0.46,0.833,5
+"Culcita macrocarpa","PA4","GBM","AUCroc",0.8656,0.145761105923357,0.636,1,5
+"Culcita macrocarpa","PA4","GBM","TSS",0.574,0.453137948090866,-0.182,1,5
+"Culcita macrocarpa","PA4","RF","AUCroc",0.8884,0.0977230781340825,0.727,0.967,5
+"Culcita macrocarpa","PA4","RF","TSS",0.4804,0.392857225974017,-0.182,0.8,5
+"Culcita macrocarpa","PA5","GBM","AUCroc",0.9062,0.0416317186769895,0.848,0.958,5
+"Culcita macrocarpa","PA5","GBM","TSS",0.6988,0.184022281259634,0.414,0.917,5
+"Culcita macrocarpa","PA5","RF","AUCroc",0.8914,0.0646977588483558,0.788,0.958,5
+"Culcita macrocarpa","PA5","RF","TSS",0.6862,0.152647305904821,0.505,0.917,5

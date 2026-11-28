@@ -2,11 +2,9 @@
 .Rhistory
 .RData
 .Ruserdata
-.gitignore
-/data/photos/
 /data/raster/download/
-/results/SDMs/
-/results/extrapolation/
+/results/SDMs/**/*.rds
 /jorge/
 /prunus/
-/doc/
+/doc/Title page.docx
+/doc/Response.docx

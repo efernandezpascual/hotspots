@@ -1,0 +1,21 @@
+"Species","PA","algo","metric.eval","mean","sd","min","max","n"
+"Euonymus japonicus","PA1","GBM","AUCroc",0.8172,0.0926374654230134,0.664,0.902,5
+"Euonymus japonicus","PA1","GBM","TSS",0.3674,0.336131373126639,-0.129,0.714,5
+"Euonymus japonicus","PA1","RF","AUCroc",0.7456,0.145798834014542,0.486,0.833,5
+"Euonymus japonicus","PA1","RF","TSS",0.326,0.282347303865293,0,0.603,5
+"Euonymus japonicus","PA2","GBM","AUCroc",0.7694,0.0601938535068158,0.684,0.825,5
+"Euonymus japonicus","PA2","GBM","TSS",0.4276,0.174990856904011,0.214,0.603,5
+"Euonymus japonicus","PA2","RF","AUCroc",0.6996,0.112861862469126,0.583,0.857,5
+"Euonymus japonicus","PA2","RF","TSS",0.2326,0.0987638597868674,0.143,0.381,5
+"Euonymus japonicus","PA3","GBM","AUCroc",0.646,0.311672103339391,0.22,0.944,5
+"Euonymus japonicus","PA3","GBM","TSS",0.2238,0.390185468719685,-0.197,0.732,5
+"Euonymus japonicus","PA3","RF","AUCroc",0.6336,0.2269874445867,0.242,0.821,5
+"Euonymus japonicus","PA3","RF","TSS",0.157,0.437003432480799,-0.25,0.732,5
+"Euonymus japonicus","PA4","GBM","AUCroc",0.7172,0.139131951758034,0.567,0.9,5
+"Euonymus japonicus","PA4","GBM","TSS",0.255,0.273635706734337,-0.133,0.6,5
+"Euonymus japonicus","PA4","RF","AUCroc",0.642,0.251554169116713,0.25,0.857,5
+"Euonymus japonicus","PA4","RF","TSS",0.2436,0.210025712711563,-0.033,0.403,5
+"Euonymus japonicus","PA5","GBM","AUCroc",0.8458,0.141140709931614,0.594,0.921,5
+"Euonymus japonicus","PA5","GBM","TSS",0.4468,0.161557110645121,0.208,0.657,5
+"Euonymus japonicus","PA5","RF","AUCroc",0.757,0.240528584579879,0.46,0.988,5
+"Euonymus japonicus","PA5","RF","TSS",0.3634,0.398796690056475,-0.125,0.833,5

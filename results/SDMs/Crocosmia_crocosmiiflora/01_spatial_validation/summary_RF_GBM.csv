@@ -1,0 +1,21 @@
+"Species","PA","algo","metric.eval","mean","sd","min","max","n"
+"Crocosmia crocosmiiflora","PA1","GBM","AUCroc",0.877,0.0549363267792815,0.784,0.928,5
+"Crocosmia crocosmiiflora","PA1","GBM","TSS",0.6432,0.102428999799861,0.498,0.73,5
+"Crocosmia crocosmiiflora","PA1","RF","AUCroc",0.849,0.0419106191793917,0.776,0.878,5
+"Crocosmia crocosmiiflora","PA1","RF","TSS",0.613,0.140636055121011,0.455,0.744,5
+"Crocosmia crocosmiiflora","PA2","GBM","AUCroc",0.855,0.0553714727996285,0.771,0.919,5
+"Crocosmia crocosmiiflora","PA2","GBM","TSS",0.5358,0.0740655115421476,0.442,0.623,5
+"Crocosmia crocosmiiflora","PA2","RF","AUCroc",0.83,0.0612249948958757,0.732,0.9,5
+"Crocosmia crocosmiiflora","PA2","RF","TSS",0.5108,0.117169535289682,0.345,0.609,5
+"Crocosmia crocosmiiflora","PA3","GBM","AUCroc",0.8656,0.0355851092453009,0.82,0.909,5
+"Crocosmia crocosmiiflora","PA3","GBM","TSS",0.5392,0.0483497673210534,0.487,0.59,5
+"Crocosmia crocosmiiflora","PA3","RF","AUCroc",0.8642,0.0298278393451487,0.833,0.911,5
+"Crocosmia crocosmiiflora","PA3","RF","TSS",0.5284,0.0720992371665609,0.433,0.616,5
+"Crocosmia crocosmiiflora","PA4","GBM","AUCroc",0.8528,0.015319921670818,0.835,0.867,5
+"Crocosmia crocosmiiflora","PA4","GBM","TSS",0.5812,0.0441893652364457,0.524,0.634,5
+"Crocosmia crocosmiiflora","PA4","RF","AUCroc",0.8358,0.0247729691397701,0.804,0.869,5
+"Crocosmia crocosmiiflora","PA4","RF","TSS",0.5686,0.0271900717174486,0.542,0.605,5
+"Crocosmia crocosmiiflora","PA5","GBM","AUCroc",0.8698,0.0539509036068906,0.833,0.965,5
+"Crocosmia crocosmiiflora","PA5","GBM","TSS",0.6138,0.154622766758327,0.466,0.862,5
+"Crocosmia crocosmiiflora","PA5","RF","AUCroc",0.8706,0.0581446472170913,0.82,0.968,5
+"Crocosmia crocosmiiflora","PA5","RF","TSS",0.5686,0.142059142613209,0.409,0.779,5

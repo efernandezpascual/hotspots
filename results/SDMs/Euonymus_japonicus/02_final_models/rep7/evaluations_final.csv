@@ -1,0 +1,7 @@
+"full.name","PA","run","algo","metric.eval","cutoff","sensitivity","specificity","calibration","validation","evaluation"
+"Euonymus.japonicus_PA1_RUN1_RF","PA1","RUN1","RF","TSS",499,100,100,1,0.75,NA
+"Euonymus.japonicus_PA1_RUN1_RF","PA1","RUN1","RF","AUCroc",498,100,100,1,0.938,NA
+"Euonymus.japonicus_PA1_allRun_RF","PA1","allRun","RF","TSS",505,100,100,1,NA,NA
+"Euonymus.japonicus_PA1_allRun_RF","PA1","allRun","RF","AUCroc",503,100,100,1,NA,NA
+"Euonymus.japonicus_allData_allRun_RF","allData","allRun","RF","TSS",505,100,100,1,NA,NA
+"Euonymus.japonicus_allData_allRun_RF","allData","allRun","RF","AUCroc",503,100,100,1,NA,NA
