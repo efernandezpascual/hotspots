@@ -1,5 +1,5 @@
 ---
-title: "Appendix S1"
+title: "Supplementary Appendix S1"
 subtitle: "Subtropical refugia in Atlantic Europe become invasion hotspots under climate change"
 output:
   pdf_document:

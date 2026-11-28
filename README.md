@@ -8,7 +8,8 @@ README.md
 This repository stores all the information related to the manuscript
 *Subtropical refugia in Atlantic Europe become invasion hotspots under
 climate change*, including the datasets, and the scripts to perform data
-analysis.
+analysis. The version of record of the manuscript is published at
+<https://doi.org/10.1111/jbi.70445>.
 
 ## Contents
 
@@ -30,4 +31,5 @@ Please cite the repository as:
 
 > Jorge Casado-Valledor, Adrián Lázaro-Lobo, Víctor González-García,
 > Eduardo Fernández-Pascual (2026) Subtropical refugia in Atlantic
-> Europe become invasion hotspots under climate change.
+> Europe become invasion hotspots under climate change. *Journal of
+> Biogeography*. <https://doi.org/10.1111/jbi.70445>

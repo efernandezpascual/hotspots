@@ -1,5 +1,5 @@
 ---
-title: "Appendix S3"
+title: "Supplementary Appendix S3"
 subtitle: "Subtropical refugia in Atlantic Europe become invasion hotspots under climate change"
 output:
   pdf_document:
@@ -13,7 +13,7 @@ header-includes:
 ---
 
 <!--
-Appendix S3: definition of the hotspot threshold and metrics of the native
+Supplementary Appendix S3: definition of the hotspot threshold and metrics of the native
 hotspots (area, present-day hotspot cells lost, invasive species in the present-day
 hotspot cells, extrapolation), with their sensitivity
 to the hotspot threshold and to the species with poorly validated models.
@@ -113,7 +113,7 @@ cat(
   "metrics refer only to the native hotspots, because the question addressed is the fate of the ",
   "native refugia; invasive hotspots are shown only for the present (main text, Figure 3).\n\n",
   "The final model of each species was fitted ", n_reps, " times, each with its own random set of ",
-  "pseudo-absences and its own seed (replicates; Appendix S2). Every metric was ",
+  "pseudo-absences and its own seed (replicates; Supplementary Appendix S2). Every metric was ",
   "calculated separately with each replicate (replicate r of all species), and the changes with ",
   "respect to the present were calculated within each replicate. Tables give the mean of the ",
   "replicates, the minimum and maximum among them in brackets, and the number of replicates in which ",
@@ -366,7 +366,7 @@ if (is.null(m_sens)) {
   cat(sprintf("All species have a spatial validation TSS of at least %.1f; no sensitivity analysis is needed.\n\n", TSS_MIN))
 } else {
   cat(sprintf(paste0(
-    "Species with a spatial validation TSS below %.1f (Appendix S2): %s. ",
+    "Species with a spatial validation TSS below %.1f (Supplementary Appendix S2): %s. ",
     "The metrics were recalculated without them: native hotspots with %d native species and a ",
     "threshold of %d (so that, as in the main analysis, at most %d native species may be absent ",
     "from a hotspot cell), and invasive richness out of %d invasive species.\n\n"),

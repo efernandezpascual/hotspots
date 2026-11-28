@@ -1,5 +1,5 @@
 ---
-title: "Appendix S2"
+title: "Supplementary Appendix S2"
 subtitle: "Subtropical refugia in Atlantic Europe become invasion hotspots under climate change"
 output:
   pdf_document:
@@ -89,7 +89,7 @@ order_species <- function(df) {
 cat(sprintf(
   paste0(
     "Species distribution models were fitted with the present-day values of three ",
-    "predictors (BIO6, BIO14 and topsoil pH; see Appendix S1) and ",
+    "predictors (BIO6, BIO14 and topsoil pH; see Supplementary Appendix S1) and ",
     "projected, without refitting, onto four scenarios for 2071-2100: SSP1-2.6, ",
     "SSP3-7.0 and SSP5-8.5 (BIO6 and BIO14 of each scenario, ensemble mean of four ",
     "global climate models) and a 'Subtropical' scenario that combines the BIO6 of ",
@@ -130,6 +130,13 @@ kable(records[, c("Species", "group", "records", "cells")],
 # Species distribution models
 
 ```{r maps, results='asis', fig.width=7, fig.height=8, fig.align="center"}
+
+cat(paste0(
+  "Figure S2.1: Predicted presence of each species in the present and in the four scenarios ",
+      "for 2071-2100, one species per page (pages 3-20; native species in green, invasive species in ",
+      "gold). Shaded cells: predicted present in at least %d of the %d Random Forest replicates. Black ",
+      "outline: study region. Subtropical: BIO6 of SSP5-8.5 with present-day BIO14.\n\n"))
+
 # Binary map of each scenario for one species: predicted presence cells are
 # coloured with the dark shade of the group (green: native, gold: invasive).
 species_maps <- function(species) {
@@ -161,17 +168,7 @@ species_maps <- function(species) {
 for (sp in species_list) {
   cat("\n\n## *", species_display(sp), "*\n\n", sep = "")
   print(species_maps(sp))
-  # Common caption of the block of maps (Figure S2.1), below the first map
-  if (sp == species_list[1]) {
-    cat(sprintf(paste0(
-      "\n\nFigure S2.1: Predicted presence of each species in the present and in the four scenarios ",
-      "for 2071-2100, one species per page (pages 3-20; native species in green, invasive species in ",
-      "gold). Shaded cells: predicted present in at least %d of the %d Random Forest replicates. Black ",
-      "outline: study region. Subtropical: BIO6 of SSP5-8.5 with present-day BIO14.\n\n"),
-      n_consensus, n_reps))
   }
-  cat("\n\\newpage\n")
-}
 ```
 
 # Model performance evaluation
