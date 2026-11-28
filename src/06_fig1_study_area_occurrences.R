@@ -1,9 +1,9 @@
 # =============================================================================
-# Figure 2 - Study area and occurrence records
+# Figure 1 - Study area and occurrence records
 # =============================================================================
 # Manuscript : Subtropical refugia in Atlantic Europe become invasion hotspots
 #              under climate change
-# Script     : 07_fig2_study_area_occurrences.R
+# Script     : 06_fig1_study_area_occurrences.R
 #
 # Purpose
 #   Map of the Iberian Atlantic study region over a grey elevation background,
@@ -17,7 +17,7 @@
 #                                     project, https://doi.org/10.1016/j.ecolind.2025.114532)
 #
 # Output
-#   results/figures/fig2_study_area.png   (170 x 100 mm, 600 dpi)
+#   results/figures/fig1_study_area.png   (170 x 100 mm, 600 dpi)
 #
 # Notes
 #   * Dark green / dark gold identify the two groups (same hues as the other
@@ -93,8 +93,8 @@ inset <- ggplot() +
   )
 
 # ---- 4. Combine and save ----------------------------------------------------
-fig2 <- ggdraw() +
+fig1 <- ggdraw() +
   draw_plot(main_panel) +
   draw_plot(inset, x = INSET$x, y = INSET$y, width = INSET$width, height = INSET$height)
 
-save_figure(fig2, "fig2_study_area", height_mm = FIG_HEIGHT_MM)
+save_figure(fig1, "fig1_study_area", height_mm = FIG_HEIGHT_MM)

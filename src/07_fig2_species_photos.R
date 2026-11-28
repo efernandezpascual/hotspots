@@ -1,9 +1,9 @@
 # =============================================================================
-# Figure 1 - Photographs of the nine native fern species
+# Figure 2 - Photographs of the nine native fern species
 # =============================================================================
 # Manuscript : Subtropical refugia in Atlantic Europe become invasion hotspots
 #              under climate change
-# Script     : 06_fig1_species_photos.R
+# Script     : 07_fig2_species_photos.R
 #
 # Purpose
 #   Identification plate (3 x 3) of the nine native fern taxa analysed in the
@@ -19,7 +19,7 @@
 #                                     correct orientation.
 #
 # Output
-#   results/figures/fig1_species_photos.png   (170 x 185 mm, 600 dpi)
+#   results/figures/fig2_species_photos.png   (170 x 185 mm, 600 dpi)
 #
 # Notes
 #   * A missing photograph is replaced by a grey placeholder and a warning.
@@ -109,7 +109,7 @@ make_panel <- function(species) {
 panels <- lapply(NATIVE_SPECIES, make_panel)
 # Each panel already has zero margin (see make_panel); plot_annotation() removes
 # the margin around the whole plate.
-fig1   <- wrap_plots(panels, ncol = N_COL) +
+fig2   <- wrap_plots(panels, ncol = N_COL) +
   plot_annotation(theme = theme(plot.margin = margin(0, 0, 0, 0)))
 
-save_figure(fig1, "fig1_species_photos", height_mm = fig_height, width_mm = FIG_WIDTH_MM)
+save_figure(fig2, "fig2_species_photos", height_mm = fig_height, width_mm = FIG_WIDTH_MM, formats = "jpg")
