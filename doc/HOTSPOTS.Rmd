@@ -1,16 +1,8 @@
 ---
 title: "Subtropical refugia in Atlantic Europe become invasion hotspots under climate change"
 output:
-  html_document:
-    toc: true
-    toc_float: true
+  bookdown::github_document2:
     number_sections: false
-    self_contained: true
-    css: hotspots.css
-  pdf_document:
-    latex_engine: xelatex
-    number_sections: false
-    keep_tex: false
 geometry: margin=2.5cm
 fontsize: 11pt
 linestretch: 1.15

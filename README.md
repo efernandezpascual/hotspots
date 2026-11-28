@@ -10,7 +10,7 @@ This repository stores all the information related to the manuscript
 climate change*, including the datasets, and the scripts to perform data
 analysis. The version of record of the manuscript is published at
 <https://doi.org/10.1111/jbi.70445>. Read the
-[manuscript](doc/HOTSPOTS.html) or download a [PDF
+[manuscript](doc/HOTSPOTS.md) or download a [PDF
 version](doc/HOTSPOTS.pdf).
 
 ## Contents
